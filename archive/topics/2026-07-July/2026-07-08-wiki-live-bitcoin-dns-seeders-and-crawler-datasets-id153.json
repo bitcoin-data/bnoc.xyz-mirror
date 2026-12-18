@@ -1,0 +1,78 @@
+{
+  "id": 153,
+  "title": "Wiki: Live Bitcoin DNS seeders and crawler datasets",
+  "fancy_title": "Wiki: Live Bitcoin DNS seeders and crawler datasets",
+  "slug": "wiki-live-bitcoin-dns-seeders-and-crawler-datasets",
+  "category_id": 10,
+  "tags": [
+    {
+      "id": 10,
+      "name": "wiki",
+      "slug": "wiki"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-07-08T19:15:09.173Z",
+  "last_posted_at": "2026-08-15T11:10:45.819Z",
+  "posts_count": 7,
+  "reply_count": 1,
+  "like_count": 10,
+  "views": 172,
+  "participant_count": 4,
+  "word_count": 1975,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 86,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 86,
+      "username": "jorisstrakeljahn",
+      "name": "Strakeljahn",
+      "avatar_template": "/user_avatar/bnoc.xyz/jorisstrakeljahn/{size}/275_2.png"
+    },
+    "last_poster": {
+      "id": 2,
+      "username": "b10c",
+      "name": "b10c",
+      "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png"
+    },
+    "participants": [
+      {
+        "id": 86,
+        "username": "jorisstrakeljahn",
+        "name": "Strakeljahn",
+        "avatar_template": "/user_avatar/bnoc.xyz/jorisstrakeljahn/{size}/275_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 2,
+        "username": "b10c",
+        "name": "b10c",
+        "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 7,
+        "username": "deadmanoz",
+        "name": "Deadmanoz",
+        "avatar_template": "/user_avatar/bnoc.xyz/deadmanoz/{size}/20_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 12,
+        "username": "matthias",
+        "name": "Matthias Grundmann",
+        "avatar_template": "/user_avatar/bnoc.xyz/matthias/{size}/39_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

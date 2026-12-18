@@ -1,0 +1,65 @@
+{
+  "id": 152,
+  "title": "OS fingerprints of ~16.6k Bitcoin nodes",
+  "fancy_title": "OS fingerprints of ~16.6k Bitcoin nodes",
+  "slug": "os-fingerprints-of-16-6k-bitcoin-nodes",
+  "category_id": 13,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-07-07T22:02:57.294Z",
+  "last_posted_at": "2026-12-01T18:52:29.743Z",
+  "posts_count": 6,
+  "reply_count": 1,
+  "like_count": 14,
+  "views": 169,
+  "participant_count": 3,
+  "word_count": 2877,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://bnoc.xyz/uploads/default/optimized/1X/7202de8e20afc36f3560ba32609f2d2ad91ac9dc_2_1024x512.png",
+  "user_id": 88,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 88,
+      "username": "ViniciusCestarii",
+      "name": "Vinicius Cestari",
+      "avatar_template": "/user_avatar/bnoc.xyz/viniciuscestarii/{size}/315_2.png"
+    },
+    "last_poster": {
+      "id": 88,
+      "username": "ViniciusCestarii",
+      "name": "Vinicius Cestari",
+      "avatar_template": "/user_avatar/bnoc.xyz/viniciuscestarii/{size}/315_2.png"
+    },
+    "participants": [
+      {
+        "id": 2,
+        "username": "b10c",
+        "name": "b10c",
+        "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 88,
+        "username": "ViniciusCestarii",
+        "name": "Vinicius Cestari",
+        "avatar_template": "/user_avatar/bnoc.xyz/viniciuscestarii/{size}/315_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 41,
+        "username": "danielabrozzoni",
+        "name": "Daniela Brozzoni",
+        "avatar_template": "/user_avatar/bnoc.xyz/danielabrozzoni/{size}/131_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

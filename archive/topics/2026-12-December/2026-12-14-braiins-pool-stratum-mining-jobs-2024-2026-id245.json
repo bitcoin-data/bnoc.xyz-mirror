@@ -1,0 +1,62 @@
+{
+  "id": 245,
+  "title": "Braiins Pool stratum mining jobs (2024-2026)",
+  "fancy_title": "Braiins Pool stratum mining jobs (2024-2026)",
+  "slug": "braiins-pool-stratum-mining-jobs-2024-2026",
+  "category_id": 6,
+  "tags": [
+    {
+      "id": 14,
+      "name": "mining",
+      "slug": "mining"
+    },
+    {
+      "id": 15,
+      "name": "stratum",
+      "slug": "stratum"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-14T22:33:14.083Z",
+  "last_posted_at": "2026-12-15T03:18:12.875Z",
+  "posts_count": 6,
+  "reply_count": 1,
+  "like_count": 4,
+  "views": 59,
+  "participant_count": 1,
+  "word_count": 3029,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 2,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 2,
+      "username": "b10c",
+      "name": "b10c",
+      "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png"
+    },
+    "last_poster": {
+      "id": 2,
+      "username": "b10c",
+      "name": "b10c",
+      "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png"
+    },
+    "participants": [
+      {
+        "id": 2,
+        "username": "b10c",
+        "name": "b10c",
+        "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png",
+        "post_count": 6
+      }
+    ]
+  }
+}

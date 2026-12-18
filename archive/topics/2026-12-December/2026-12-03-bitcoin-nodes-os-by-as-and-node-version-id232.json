@@ -1,0 +1,65 @@
+{
+  "id": 232,
+  "title": "Bitcoin nodes OS by AS and node version",
+  "fancy_title": "Bitcoin nodes OS by AS and node version",
+  "slug": "bitcoin-nodes-os-by-as-and-node-version",
+  "category_id": 6,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-12-03T14:32:23.470Z",
+  "last_posted_at": "2026-12-04T02:37:38.906Z",
+  "posts_count": 3,
+  "reply_count": 0,
+  "like_count": 5,
+  "views": 62,
+  "participant_count": 3,
+  "word_count": 1003,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://bnoc.xyz/uploads/default/optimized/1X/d1e83bc3ba5b1bb3ac9f4099ac6292711a20c131_2_1024x456.png",
+  "user_id": 88,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 88,
+      "username": "ViniciusCestarii",
+      "name": "Vinicius Cestari",
+      "avatar_template": "/user_avatar/bnoc.xyz/viniciuscestarii/{size}/315_2.png"
+    },
+    "last_poster": {
+      "id": 2,
+      "username": "b10c",
+      "name": "b10c",
+      "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png"
+    },
+    "participants": [
+      {
+        "id": 2,
+        "username": "b10c",
+        "name": "b10c",
+        "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 72,
+        "username": "m4ycon",
+        "name": "Maycon Fabio",
+        "avatar_template": "/user_avatar/bnoc.xyz/m4ycon/{size}/203_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 88,
+        "username": "ViniciusCestarii",
+        "name": "Vinicius Cestari",
+        "avatar_template": "/user_avatar/bnoc.xyz/viniciuscestarii/{size}/315_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": 17,
+  "title": "/Satoshi:25.0.0/ and /Satoshi:25.1.0/ clients disrespecting fRelay",
+  "fancy_title": "/Satoshi:25.0.0/ and /Satoshi:25.1.0/ clients disrespecting fRelay",
+  "slug": "satoshi-25-0-0-and-satoshi-25-1-0-clients-disrespecting-frelay",
+  "category_id": 14,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2025-10-13T18:49:57.627Z",
+  "last_posted_at": "2026-12-07T19:04:16.923Z",
+  "posts_count": 9,
+  "reply_count": 3,
+  "like_count": 5,
+  "views": 169,
+  "participant_count": 3,
+  "word_count": 4527,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://bnoc.xyz/uploads/default/optimized/1X/f250c7e965639f344786fb504bd7ca390a509ce2_2_1024x199.png",
+  "user_id": 2,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 2,
+      "username": "b10c",
+      "name": "b10c",
+      "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png"
+    },
+    "last_poster": {
+      "id": 2,
+      "username": "b10c",
+      "name": "b10c",
+      "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png"
+    },
+    "participants": [
+      {
+        "id": 2,
+        "username": "b10c",
+        "name": "b10c",
+        "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png",
+        "post_count": 5
+      },
+      {
+        "id": 43,
+        "username": "stratospher",
+        "name": "stratospher",
+        "avatar_template": "/user_avatar/bnoc.xyz/stratospher/{size}/134_2.png",
+        "post_count": 3
+      },
+      {
+        "id": 41,
+        "username": "danielabrozzoni",
+        "name": "Daniela Brozzoni",
+        "avatar_template": "/user_avatar/bnoc.xyz/danielabrozzoni/{size}/131_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

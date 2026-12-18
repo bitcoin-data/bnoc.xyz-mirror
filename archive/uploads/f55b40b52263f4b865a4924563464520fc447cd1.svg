@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+    <style>
+        .favicon { fill: #35383A; }
+        @media (prefers-color-scheme: dark) {
+        .favicon { fill: white; }
+        }
+    </style>
+    <path class="favicon" d="m 45.13865,5.5002 h -27.6398 v 116.9996 h 27.6398 z"/>
+    <path class="favicon" d="m 65.98645,10.2685 h -13.7429 v 98.1283 h 13.7429 z"/>
+    <path class="favicon" d="m 83.13305,18.6604 h -11.4636 v 81.3344 h 11.4636 z"/>
+    <path class="favicon" d="m 95.85915,24.0405 h -8.0442 v 70.5743 h 8.0442 z"/>
+    <path class="favicon" d="m 104.73515,29.4363 h -5.272 v 59.7825 h 5.272 z"/>
+    <path class="favicon" d="m 110.50115,34.2671 h -2.691 v 50.1217 h 2.691 z"/>
+</svg>

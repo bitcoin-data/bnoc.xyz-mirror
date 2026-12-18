@@ -1,0 +1,64 @@
+{
+  "id": 230,
+  "title": "ProbeLab.io: Tor under DDoS, seen from the Bitcoin Network",
+  "fancy_title": "ProbeLab.io: Tor under DDoS, seen from the Bitcoin Network",
+  "slug": "probelab-io-tor-under-ddos-seen-from-the-bitcoin-network",
+  "category_id": 6,
+  "tags": [
+    {
+      "id": 3,
+      "name": "p2p",
+      "slug": "p2p"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-02T15:05:41.589Z",
+  "last_posted_at": "2026-12-02T19:21:07.586Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 4,
+  "views": 43,
+  "participant_count": 2,
+  "word_count": 285,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://bnoc.xyz/uploads/default/optimized/1X/dec5e37e1cec27bf85b2a82c7a6365ba6731b0b1_2_1024x537.jpeg",
+  "user_id": 12,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 12,
+      "username": "matthias",
+      "name": "Matthias Grundmann",
+      "avatar_template": "/user_avatar/bnoc.xyz/matthias/{size}/39_2.png"
+    },
+    "last_poster": {
+      "id": 43,
+      "username": "stratospher",
+      "name": "stratospher",
+      "avatar_template": "/user_avatar/bnoc.xyz/stratospher/{size}/134_2.png"
+    },
+    "participants": [
+      {
+        "id": 12,
+        "username": "matthias",
+        "name": "Matthias Grundmann",
+        "avatar_template": "/user_avatar/bnoc.xyz/matthias/{size}/39_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 43,
+        "username": "stratospher",
+        "name": "stratospher",
+        "avatar_template": "/user_avatar/bnoc.xyz/stratospher/{size}/134_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

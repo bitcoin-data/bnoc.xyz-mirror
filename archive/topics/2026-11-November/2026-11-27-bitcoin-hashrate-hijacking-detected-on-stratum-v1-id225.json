@@ -1,0 +1,62 @@
+{
+  "id": 225,
+  "title": "Bitcoin Hashrate Hijacking Detected on Stratum V1",
+  "fancy_title": "Bitcoin Hashrate Hijacking Detected on Stratum V1",
+  "slug": "bitcoin-hashrate-hijacking-detected-on-stratum-v1",
+  "category_id": 6,
+  "tags": [
+    {
+      "id": 14,
+      "name": "mining",
+      "slug": "mining"
+    },
+    {
+      "id": 15,
+      "name": "stratum",
+      "slug": "stratum"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-11-27T15:43:04.818Z",
+  "last_posted_at": "2026-11-27T15:50:09.662Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 1,
+  "views": 57,
+  "participant_count": 1,
+  "word_count": 153,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://bnoc.xyz/uploads/default/optimized/1X/0ed346bb1de1128bae9f069fa64fffbb8b4f6426_2_1024x537.png",
+  "user_id": 2,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 2,
+      "username": "b10c",
+      "name": "b10c",
+      "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png"
+    },
+    "last_poster": {
+      "id": 2,
+      "username": "b10c",
+      "name": "b10c",
+      "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png"
+    },
+    "participants": [
+      {
+        "id": 2,
+        "username": "b10c",
+        "name": "b10c",
+        "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png",
+        "post_count": 2
+      }
+    ]
+  }
+}

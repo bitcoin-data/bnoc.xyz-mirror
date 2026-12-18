@@ -1,0 +1,79 @@
+{
+  "id": 100,
+  "title": "Slowish blocks on Signet",
+  "fancy_title": "Slowish blocks on Signet",
+  "slug": "slowish-blocks-on-signet",
+  "category_id": 7,
+  "tags": [],
+  "tags_descriptions": {},
+  "created_at": "2026-03-26T19:04:52.370Z",
+  "last_posted_at": "2026-04-13T09:59:53.152Z",
+  "posts_count": 20,
+  "reply_count": 9,
+  "like_count": 33,
+  "views": 465,
+  "participant_count": 5,
+  "word_count": 3732,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 9,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 9,
+      "username": "Antoine",
+      "name": "Antoine Poinsot",
+      "avatar_template": "/user_avatar/bnoc.xyz/antoine/{size}/36_2.png"
+    },
+    "last_poster": {
+      "id": 2,
+      "username": "b10c",
+      "name": "b10c",
+      "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png"
+    },
+    "participants": [
+      {
+        "id": 2,
+        "username": "b10c",
+        "name": "b10c",
+        "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png",
+        "post_count": 8
+      },
+      {
+        "id": 9,
+        "username": "Antoine",
+        "name": "Antoine Poinsot",
+        "avatar_template": "/user_avatar/bnoc.xyz/antoine/{size}/36_2.png",
+        "post_count": 5
+      },
+      {
+        "id": 16,
+        "username": "ajtowns",
+        "name": "Anthony Towns",
+        "avatar_template": "/user_avatar/bnoc.xyz/ajtowns/{size}/64_2.png",
+        "post_count": 4
+      },
+      {
+        "id": 5,
+        "username": "Emzy",
+        "name": "Stephan Oeste",
+        "avatar_template": "/user_avatar/bnoc.xyz/emzy/{size}/14_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 25,
+        "username": "davidgumberg",
+        "name": "David Gumberg",
+        "avatar_template": "/user_avatar/bnoc.xyz/davidgumberg/{size}/84_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 246,
+  "title": "Bitcoin P2P traffic analysis with ML",
+  "fancy_title": "Bitcoin P2P traffic analysis with ML",
+  "slug": "bitcoin-p2p-traffic-analysis-with-ml",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 3,
+      "name": "p2p",
+      "slug": "p2p"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-16T22:30:47.643Z",
+  "last_posted_at": "2026-12-17T12:48:11.397Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 1,
+  "views": 62,
+  "participant_count": 2,
+  "word_count": 2211,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://bnoc.xyz/uploads/default/optimized/1X/9eb8b93e458b7bd002af80d4dcb92eba00a98b64_2_1024x640.svg",
+  "user_id": 70,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 70,
+      "username": "victorandre957",
+      "name": "Victor Andr\u00e9 De Moraes",
+      "avatar_template": "/user_avatar/bnoc.xyz/victorandre957/{size}/196_2.png"
+    },
+    "last_poster": {
+      "id": 88,
+      "username": "ViniciusCestarii",
+      "name": "Vinicius Cestari",
+      "avatar_template": "/user_avatar/bnoc.xyz/viniciuscestarii/{size}/315_2.png"
+    },
+    "participants": [
+      {
+        "id": 70,
+        "username": "victorandre957",
+        "name": "Victor Andr\u00e9 De Moraes",
+        "avatar_template": "/user_avatar/bnoc.xyz/victorandre957/{size}/196_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 88,
+        "username": "ViniciusCestarii",
+        "name": "Vinicius Cestari",
+        "avatar_template": "/user_avatar/bnoc.xyz/viniciuscestarii/{size}/315_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 234,
+  "title": "BIP324-decryptor and a wireshark plugin for bitcoinv2",
+  "fancy_title": "BIP324-decryptor and a wireshark plugin for bitcoinv2",
+  "slug": "bip324-decryptor-and-a-wireshark-plugin-for-bitcoinv2",
+  "category_id": 13,
+  "tags": [
+    {
+      "id": 3,
+      "name": "p2p",
+      "slug": "p2p"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-04T14:56:52.490Z",
+  "last_posted_at": "2026-12-04T17:08:37.625Z",
+  "posts_count": 3,
+  "reply_count": 1,
+  "like_count": 3,
+  "views": 49,
+  "participant_count": 2,
+  "word_count": 455,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": "https://bnoc.xyz/uploads/default/original/1X/b75312cceb20618594e842401f399703411874f2.png",
+  "user_id": 69,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 69,
+      "username": "Razor",
+      "name": "Razvan Pricop",
+      "avatar_template": "/user_avatar/bnoc.xyz/razor/{size}/193_2.png"
+    },
+    "last_poster": {
+      "id": 69,
+      "username": "Razor",
+      "name": "Razvan Pricop",
+      "avatar_template": "/user_avatar/bnoc.xyz/razor/{size}/193_2.png"
+    },
+    "participants": [
+      {
+        "id": 69,
+        "username": "Razor",
+        "name": "Razvan Pricop",
+        "avatar_template": "/user_avatar/bnoc.xyz/razor/{size}/193_2.png",
+        "post_count": 2
+      },
+      {
+        "id": 2,
+        "username": "b10c",
+        "name": "b10c",
+        "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}

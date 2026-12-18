@@ -1,0 +1,62 @@
+{
+  "id": 243,
+  "title": "Tx-Spy: Brno University of Technology (147.229.8.240, anton1.fit.vutbr.cz, AS197451)",
+  "fancy_title": "Tx-Spy: Brno University of Technology (147.229.8.240, anton1.fit.vutbr.cz, AS197451)",
+  "slug": "tx-spy-brno-university-of-technology-147-229-8-240-anton1-fit-vutbr-cz-as197451",
+  "category_id": 14,
+  "tags": [
+    {
+      "id": 3,
+      "name": "p2p",
+      "slug": "p2p"
+    },
+    {
+      "id": 1,
+      "name": "spy-node",
+      "slug": "spy-node"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-08T20:22:13.789Z",
+  "last_posted_at": "2026-12-08T23:43:01.137Z",
+  "posts_count": 3,
+  "reply_count": 0,
+  "like_count": 4,
+  "views": 80,
+  "participant_count": 1,
+  "word_count": 1332,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 2,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 2,
+      "username": "b10c",
+      "name": "b10c",
+      "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png"
+    },
+    "last_poster": {
+      "id": 2,
+      "username": "b10c",
+      "name": "b10c",
+      "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png"
+    },
+    "participants": [
+      {
+        "id": 2,
+        "username": "b10c",
+        "name": "b10c",
+        "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png",
+        "post_count": 3
+      }
+    ]
+  }
+}
