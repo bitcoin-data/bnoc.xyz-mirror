@@ -8,3 +8,13 @@ To test the archive, I’m also generating a mirror from the archive: [https://m
 
 -------------------------
 
+b10c | 2026-12-18 01:00:51 UTC | #2
+
+there's now also a GitHub hosted version of this
+
+https://github.com/bitcoin-data/bnoc.xyz-mirror
+
+with https://bitcoin-data.github.io/bnoc.xyz-mirror/ as GitHub Pages version
+
+-------------------------
+

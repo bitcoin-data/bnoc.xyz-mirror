@@ -13,13 +13,13 @@
   ],
   "tags_descriptions": {},
   "created_at": "2026-12-16T22:30:47.643Z",
-  "last_posted_at": "2026-12-17T12:48:11.397Z",
-  "posts_count": 2,
+  "last_posted_at": "2026-12-18T02:01:51.460Z",
+  "posts_count": 3,
   "reply_count": 0,
-  "like_count": 1,
-  "views": 62,
-  "participant_count": 2,
-  "word_count": 2211,
+  "like_count": 2,
+  "views": 66,
+  "participant_count": 3,
+  "word_count": 2303,
   "archetype": "regular",
   "visible": true,
   "closed": false,
@@ -39,10 +39,10 @@
       "avatar_template": "/user_avatar/bnoc.xyz/victorandre957/{size}/196_2.png"
     },
     "last_poster": {
-      "id": 88,
-      "username": "ViniciusCestarii",
-      "name": "Vinicius Cestari",
-      "avatar_template": "/user_avatar/bnoc.xyz/viniciuscestarii/{size}/315_2.png"
+      "id": 72,
+      "username": "m4ycon",
+      "name": "Maycon Fabio",
+      "avatar_template": "/user_avatar/bnoc.xyz/m4ycon/{size}/203_2.png"
     },
     "participants": [
       {
@@ -50,6 +50,13 @@
         "username": "victorandre957",
         "name": "Victor Andr\u00e9 De Moraes",
         "avatar_template": "/user_avatar/bnoc.xyz/victorandre957/{size}/196_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 72,
+        "username": "m4ycon",
+        "name": "Maycon Fabio",
+        "avatar_template": "/user_avatar/bnoc.xyz/m4ycon/{size}/203_2.png",
         "post_count": 1
       },
       {

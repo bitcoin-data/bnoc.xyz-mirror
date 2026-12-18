@@ -169,3 +169,13 @@ Have you considered testing BIP324 decoy packets or padding in the lab, and retr
 
 -------------------------
 
+m4ycon | 2026-12-18 02:01:51 UTC | #3
+
+Really great work Victor!
+
+Just to confirm from reading your post and talking with a clanker about your experiment implementation, it seems that  -- in terms of the simulation topology -- the observer "sees" everything (way more than  what an ISP would), so your results act as an optimistic bound for the attacker, right? Anyway, those are really great numbers!
+
+I guess that a more realistic scenario would be to get traffic data from an ISP, but it sounds impractical. Do you have any idea on how you could test this in the wild?
+
+-------------------------
+
