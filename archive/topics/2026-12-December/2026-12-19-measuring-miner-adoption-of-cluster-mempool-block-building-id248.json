@@ -1,0 +1,64 @@
+{
+  "id": 248,
+  "title": "Measuring miner adoption of cluster mempool block building",
+  "fancy_title": "Measuring miner adoption of cluster mempool block building",
+  "slug": "measuring-miner-adoption-of-cluster-mempool-block-building",
+  "category_id": 7,
+  "tags": [
+    {
+      "id": 14,
+      "name": "mining",
+      "slug": "mining"
+    }
+  ],
+  "tags_descriptions": {},
+  "created_at": "2026-12-19T14:09:52.667Z",
+  "last_posted_at": "2026-12-20T00:29:05.144Z",
+  "posts_count": 2,
+  "reply_count": 0,
+  "like_count": 1,
+  "views": 10,
+  "participant_count": 2,
+  "word_count": 150,
+  "archetype": "regular",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "has_accepted_answer": false,
+  "image_url": null,
+  "user_id": 96,
+  "deleted_at": null,
+  "details": {
+    "created_by": {
+      "id": 96,
+      "username": "ismaelsadeeq",
+      "name": "Abubakar Sadiq Ismail",
+      "avatar_template": "/user_avatar/bnoc.xyz/ismaelsadeeq/{size}/410_2.png"
+    },
+    "last_poster": {
+      "id": 2,
+      "username": "b10c",
+      "name": "b10c",
+      "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png"
+    },
+    "participants": [
+      {
+        "id": 2,
+        "username": "b10c",
+        "name": "b10c",
+        "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 96,
+        "username": "ismaelsadeeq",
+        "name": "Abubakar Sadiq Ismail",
+        "avatar_template": "/user_avatar/bnoc.xyz/ismaelsadeeq/{size}/410_2.png",
+        "post_count": 1
+      }
+    ]
+  }
+}
