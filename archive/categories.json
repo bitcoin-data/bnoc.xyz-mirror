@@ -10,7 +10,7 @@
       "emoji": null,
       "slug": "research",
       "topic_count": 19,
-      "post_count": 99,
+      "post_count": 100,
       "position": 6,
       "description": "A place for sharing and discussing scientific research that touch the Bitcoin network.",
       "description_text": "A place for sharing and discussing scientific research that touch the Bitcoin network.",
@@ -47,7 +47,7 @@
         "notify_on_staff_accept_solved": "false",
         "empty_box_on_unsolved": "false"
       },
-      "topics_day": 1,
+      "topics_day": 0,
       "topics_week": 2,
       "topics_month": 2,
       "topics_year": 15,
@@ -349,7 +349,7 @@
       },
       "topics_day": 0,
       "topics_week": 1,
-      "topics_month": 15,
+      "topics_month": 14,
       "topics_year": 50,
       "topics_all_time": 64,
       "subcategory_ids": [
