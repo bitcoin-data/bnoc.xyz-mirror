@@ -63,14 +63,14 @@
           "id": 248,
           "title": "Measuring miner adoption of cluster mempool block building",
           "slug": "measuring-miner-adoption-of-cluster-mempool-block-building",
-          "posts_count": 2,
+          "posts_count": 4,
           "reply_count": 0,
-          "highest_post_number": 2,
+          "highest_post_number": 4,
           "image_url": null,
           "created_at": "2026-12-19T14:09:52.667Z",
-          "last_posted_at": "2026-12-20T00:29:05.144Z",
+          "last_posted_at": "2026-12-22T00:12:28.397Z",
           "bumped": true,
-          "bumped_at": "2026-12-20T00:29:05.144Z",
+          "bumped_at": "2026-12-22T00:12:28.397Z",
           "archetype": "regular",
           "unseen": false,
           "pinned": false,
@@ -82,10 +82,10 @@
           "liked": null,
           "has_accepted_answer": false,
           "last_poster": {
-            "id": 2,
-            "username": "b10c",
-            "name": "b10c",
-            "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png"
+            "id": 72,
+            "username": "m4ycon",
+            "name": "Maycon Fabio",
+            "avatar_template": "/user_avatar/bnoc.xyz/m4ycon/{size}/203_2.png"
           }
         },
         {
@@ -213,14 +213,14 @@
           "id": 144,
           "title": "Archive of BNOC",
           "slug": "archive-of-bnoc",
-          "posts_count": 2,
-          "reply_count": 0,
-          "highest_post_number": 2,
+          "posts_count": 3,
+          "reply_count": 1,
+          "highest_post_number": 3,
           "image_url": null,
           "created_at": "2026-06-23T14:08:35.795Z",
-          "last_posted_at": "2026-12-18T01:00:36.371Z",
+          "last_posted_at": "2026-12-21T18:05:58.704Z",
           "bumped": true,
-          "bumped_at": "2026-12-18T01:00:36.371Z",
+          "bumped_at": "2026-12-21T18:05:58.704Z",
           "archetype": "regular",
           "unseen": false,
           "pinned": false,
@@ -232,10 +232,10 @@
           "liked": null,
           "has_accepted_answer": false,
           "last_poster": {
-            "id": 2,
-            "username": "b10c",
-            "name": "b10c",
-            "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png"
+            "id": 62,
+            "username": "sorukumar",
+            "name": "Saurabh Kumar",
+            "avatar_template": "/user_avatar/bnoc.xyz/sorukumar/{size}/175_2.png"
           }
         },
         {
@@ -349,7 +349,7 @@
       },
       "topics_day": 0,
       "topics_week": 1,
-      "topics_month": 14,
+      "topics_month": 13,
       "topics_year": 50,
       "topics_all_time": 64,
       "subcategory_ids": [
@@ -504,7 +504,7 @@
       },
       "topics_day": 0,
       "topics_week": 0,
-      "topics_month": 6,
+      "topics_month": 5,
       "topics_year": 9,
       "topics_all_time": 11,
       "subcategory_ids": [],
