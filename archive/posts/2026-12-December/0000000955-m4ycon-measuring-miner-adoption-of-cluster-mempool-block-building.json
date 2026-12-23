@@ -7,15 +7,15 @@
   "cooked": "<p>It doesn\u2019t answer this question exactly, but maybe it could help: I\u2019ve been working on <a href=\"https://github.com/m4ycon/cluster-mempool-observer\" rel=\"noopener nofollow ugc\">Cluster Mempool Observer</a> (CMO) as part of <a href=\"https://github.com/0xB10C/project-ideas/issues/15\" rel=\"noopener nofollow ugc\">0xB10C/project-ideas#15</a>, it acts like a \u201cmempool recorder\u201d, so every movement related to transactions going in/out mempool is persisted at a SQL database \u2013 including a snapshot of every cluster and its chunks. I wasn\u2019t getting a good correctness rate over time (an exact match between my database and the node\u2019s mempool), until last week. I calculate this correctness comparing <a href=\"https://github.com/bitcoin/bitcoin/blob/v31.0/src/rpc/mempool.cpp#L609\" rel=\"noopener nofollow ugc\">getmempoolfeeratediagram</a> response to my database\u2019s chunks, as a proof that the data is correct. After some upgrades it got really good, it is 100% most of the time!</p>\n<p>I don\u2019t know if you\u2019re planning to use past data or start collecting from now on. If from now on, I think CMO is a great ally to get this data and verify if miners are using cluster mempool. Also, I\u2019d be happy to share data from my <a href=\"https://cluster-mempool-observer.m4ycon.com/\" rel=\"noopener nofollow ugc\">running app</a> \u2013 the more precise data is since 2026-12-18.</p>",
   "post_number": 4,
   "post_type": 1,
-  "posts_count": 4,
+  "posts_count": 5,
   "updated_at": "2026-12-22T00:12:28.397Z",
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
   "incoming_link_count": 0,
-  "reads": 4,
-  "readers_count": 3,
-  "score": 0.8,
+  "reads": 7,
+  "readers_count": 6,
+  "score": 16.4,
   "yours": false,
   "topic_id": 248,
   "topic_slug": "measuring-miner-adoption-of-cluster-mempool-block-building",
@@ -39,7 +39,12 @@
   "user_title": null,
   "bookmarked": false,
   "raw": "It doesn't answer this question exactly, but maybe it could help: I've been working on [Cluster Mempool Observer](https://github.com/m4ycon/cluster-mempool-observer) (CMO) as part of [0xB10C/project-ideas#15](https://github.com/0xB10C/project-ideas/issues/15), it acts like a \"mempool recorder\", so every movement related to transactions going in/out mempool is persisted at a SQL database -- including a snapshot of every cluster and its chunks. I wasn't getting a good correctness rate over time (an exact match between my database and the node's mempool), until last week. I calculate this correctness comparing [getmempoolfeeratediagram](https://github.com/bitcoin/bitcoin/blob/v31.0/src/rpc/mempool.cpp#L609) response to my database's chunks, as a proof that the data is correct. After some upgrades it got really good, it is 100% most of the time!\n\nI don't know if you're planning to use past data or start collecting from now on. If from now on, I think CMO is a great ally to get this data and verify if miners are using cluster mempool. Also, I'd be happy to share data from my [running app](https://cluster-mempool-observer.m4ycon.com/) -- the more precise data is since 2026-12-18.",
-  "actions_summary": [],
+  "actions_summary": [
+    {
+      "id": 2,
+      "count": 1
+    }
+  ],
   "moderator": false,
   "admin": false,
   "staff": false,
@@ -54,9 +59,15 @@
   "excerpt": "It doesn\u2019t answer this question exactly, but maybe it could help: I\u2019ve been working on <a href=\"https://github.com/m4ycon/cluster-mempool-observer\" rel=\"noopener nofollow ugc\">Cluster Mempool Observer</a> (CMO) as part of <a href=\"https://github.com/0xB10C/project-ideas/issues/15\" rel=\"noopener nofollow ugc\">0xB10C/project-ideas#15</a>, it acts like a \u201cmempool recorder\u201d, so every movement related to transactions going in/out mempool is persisted at a SQL database \u2013 including a sna&hellip;",
   "truncated": true,
   "post_url": "/t/measuring-miner-adoption-of-cluster-mempool-block-building/248/4",
-  "reactions": [],
+  "reactions": [
+    {
+      "id": "+1",
+      "type": "emoji",
+      "count": 1
+    }
+  ],
   "current_user_reaction": null,
-  "reaction_users_count": 0,
+  "reaction_users_count": 1,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,
