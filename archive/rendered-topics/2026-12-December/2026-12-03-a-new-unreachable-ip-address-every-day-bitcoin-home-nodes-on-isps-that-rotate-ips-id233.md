@@ -278,3 +278,13 @@ The convergence rate will affect **address propagation** for new nodes, but also
 
 -------------------------
 
+naiyoma | 2026-12-23 13:11:06 UTC | #13
+
+[quote="b10c, post:9, topic:233"]
+For 1., can you check if your IP changing also means your connections all dropped?
+[/quote]
+
+Yes, every established  IPv4 connection was dropped within minutes after the IP change
+
+-------------------------
+
