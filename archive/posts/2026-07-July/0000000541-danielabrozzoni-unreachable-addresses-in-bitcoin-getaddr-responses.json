@@ -12,10 +12,10 @@
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 44,
+  "incoming_link_count": 45,
   "reads": 22,
   "readers_count": 21,
-  "score": 329.4,
+  "score": 334.4,
   "yours": false,
   "topic_id": 155,
   "topic_slug": "unreachable-addresses-in-bitcoin-getaddr-responses",
@@ -72,6 +72,5 @@
   "can_accept_answer": false,
   "can_unaccept_answer": false,
   "accepted_answer": false,
-  "topic_accepted_answer": null,
-  "can_vote": false
+  "topic_accepted_answer": null
 }

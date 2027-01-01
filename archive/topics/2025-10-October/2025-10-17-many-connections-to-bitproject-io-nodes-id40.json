@@ -11,7 +11,7 @@
   "posts_count": 30,
   "reply_count": 15,
   "like_count": 28,
-  "views": 1190,
+  "views": 1192,
   "participant_count": 7,
   "word_count": 2585,
   "archetype": "regular",
@@ -47,17 +47,17 @@
         "post_count": 10
       },
       {
-        "id": 8,
-        "username": "instagibbs",
-        "name": "Gregory Sanders",
-        "avatar_template": "/user_avatar/bnoc.xyz/instagibbs/{size}/34_2.png",
-        "post_count": 6
-      },
-      {
         "id": 9,
         "username": "Antoine",
         "name": "Antoine Poinsot",
         "avatar_template": "/user_avatar/bnoc.xyz/antoine/{size}/36_2.png",
+        "post_count": 6
+      },
+      {
+        "id": 8,
+        "username": "instagibbs",
+        "name": "Gregory Sanders",
+        "avatar_template": "/user_avatar/bnoc.xyz/instagibbs/{size}/34_2.png",
         "post_count": 6
       },
       {
@@ -75,17 +75,17 @@
         "post_count": 2
       },
       {
-        "id": 3,
-        "username": "mzumsande",
-        "name": "Martin Zumsande",
-        "avatar_template": "/user_avatar/bnoc.xyz/mzumsande/{size}/11_2.png",
-        "post_count": 1
-      },
-      {
         "id": 50,
         "username": "willcl-ark",
         "name": "Will Clark",
         "avatar_template": "/user_avatar/bnoc.xyz/willcl-ark/{size}/148_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 3,
+        "username": "mzumsande",
+        "name": "Martin Zumsande",
+        "avatar_template": "/user_avatar/bnoc.xyz/mzumsande/{size}/11_2.png",
         "post_count": 1
       }
     ]

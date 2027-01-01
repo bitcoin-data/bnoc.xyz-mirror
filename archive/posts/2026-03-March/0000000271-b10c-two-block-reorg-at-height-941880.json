@@ -12,10 +12,10 @@
   "reply_count": 1,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 2815,
+  "incoming_link_count": 2826,
   "reads": 40,
   "readers_count": 39,
-  "score": 14148.0,
+  "score": 14203.0,
   "yours": false,
   "topic_id": 97,
   "topic_slug": "two-block-reorg-at-height-941880",
@@ -72,6 +72,5 @@
   "can_accept_answer": false,
   "can_unaccept_answer": false,
   "accepted_answer": false,
-  "topic_accepted_answer": null,
-  "can_vote": false
+  "topic_accepted_answer": null
 }

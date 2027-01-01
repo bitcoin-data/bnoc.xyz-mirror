@@ -12,10 +12,10 @@
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 31,
+  "incoming_link_count": 33,
   "reads": 18,
   "readers_count": 17,
-  "score": 248.6,
+  "score": 258.6,
   "yours": false,
   "topic_id": 193,
   "topic_slug": "satoshi-31-0-0-peers-with-no-service-flags-and-protocol-70015-pushed-transactions-then-stopped-together-on-oct-18",
@@ -72,6 +72,5 @@
   "can_accept_answer": false,
   "can_unaccept_answer": false,
   "accepted_answer": false,
-  "topic_accepted_answer": true,
-  "can_vote": false
+  "topic_accepted_answer": true
 }

@@ -12,10 +12,10 @@
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 27,
-  "reads": 28,
-  "readers_count": 27,
-  "score": 185.6,
+  "incoming_link_count": 29,
+  "reads": 29,
+  "readers_count": 28,
+  "score": 210.8,
   "yours": false,
   "topic_id": 61,
   "topic_slug": "waves-of-unreachable-addresses-being-gossiped",
@@ -42,7 +42,7 @@
   "actions_summary": [
     {
       "id": 2,
-      "count": 3
+      "count": 4
     }
   ],
   "moderator": true,
@@ -63,7 +63,7 @@
     {
       "id": "heart",
       "type": "emoji",
-      "count": 2
+      "count": 3
     },
     {
       "id": "+1",
@@ -72,11 +72,10 @@
     }
   ],
   "current_user_reaction": null,
-  "reaction_users_count": 3,
+  "reaction_users_count": 4,
   "current_user_used_main_reaction": false,
   "can_accept_answer": false,
   "can_unaccept_answer": false,
   "accepted_answer": false,
-  "topic_accepted_answer": true,
-  "can_vote": false
+  "topic_accepted_answer": true
 }

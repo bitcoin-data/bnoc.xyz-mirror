@@ -12,10 +12,10 @@
   "reply_count": 3,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 60,
+  "incoming_link_count": 65,
   "reads": 22,
   "readers_count": 21,
-  "score": 439.4,
+  "score": 464.4,
   "yours": false,
   "topic_id": 213,
   "topic_slug": "peers-census-and-analysis-mapping-infrastructure-and-vulnerabilities-exposure",
@@ -72,6 +72,5 @@
   "can_accept_answer": false,
   "can_unaccept_answer": false,
   "accepted_answer": false,
-  "topic_accepted_answer": null,
-  "can_vote": false
+  "topic_accepted_answer": null
 }

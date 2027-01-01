@@ -12,10 +12,10 @@
   "reply_count": 2,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 18,
+  "incoming_link_count": 20,
   "reads": 32,
   "readers_count": 31,
-  "score": 106.4,
+  "score": 116.4,
   "yours": false,
   "topic_id": 12,
   "topic_slug": "linkinglion-an-entity-linking-bitcoin-transactions-to-ips",
@@ -61,6 +61,5 @@
   "can_accept_answer": false,
   "can_unaccept_answer": false,
   "accepted_answer": false,
-  "topic_accepted_answer": null,
-  "can_vote": false
+  "topic_accepted_answer": null
 }

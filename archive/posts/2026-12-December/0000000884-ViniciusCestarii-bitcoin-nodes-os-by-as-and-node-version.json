@@ -12,10 +12,10 @@
   "reply_count": 2,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 2,
+  "incoming_link_count": 3,
   "reads": 13,
   "readers_count": 12,
-  "score": 97.6,
+  "score": 102.6,
   "yours": false,
   "topic_id": 232,
   "topic_slug": "bitcoin-nodes-os-by-as-and-node-version",
@@ -72,6 +72,5 @@
   "can_accept_answer": false,
   "can_unaccept_answer": false,
   "accepted_answer": false,
-  "topic_accepted_answer": null,
-  "can_vote": false
+  "topic_accepted_answer": null
 }

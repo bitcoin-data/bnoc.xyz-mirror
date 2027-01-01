@@ -12,10 +12,10 @@
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 136,
+  "incoming_link_count": 137,
   "reads": 12,
   "readers_count": 11,
-  "score": 727.4,
+  "score": 732.4,
   "yours": false,
   "topic_id": 243,
   "topic_slug": "tx-spy-brno-university-of-technology-147-229-8-240-anton1-fit-vutbr-cz-as197451",
@@ -77,6 +77,5 @@
   "can_accept_answer": false,
   "can_unaccept_answer": false,
   "accepted_answer": false,
-  "topic_accepted_answer": null,
-  "can_vote": false
+  "topic_accepted_answer": null
 }

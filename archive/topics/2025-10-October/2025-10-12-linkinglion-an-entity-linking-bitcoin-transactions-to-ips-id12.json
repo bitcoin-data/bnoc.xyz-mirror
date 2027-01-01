@@ -17,7 +17,7 @@
   "posts_count": 18,
   "reply_count": 7,
   "like_count": 11,
-  "views": 443,
+  "views": 449,
   "participant_count": 6,
   "word_count": 2857,
   "archetype": "regular",
@@ -60,20 +60,6 @@
         "post_count": 2
       },
       {
-        "id": 7,
-        "username": "deadmanoz",
-        "name": "Deadmanoz",
-        "avatar_template": "/user_avatar/bnoc.xyz/deadmanoz/{size}/20_2.png",
-        "post_count": 1
-      },
-      {
-        "id": 12,
-        "username": "matthias",
-        "name": "Matthias Grundmann",
-        "avatar_template": "/user_avatar/bnoc.xyz/matthias/{size}/39_2.png",
-        "post_count": 1
-      },
-      {
         "id": 21,
         "username": "Crypt-iQ",
         "name": "Eugene",
@@ -85,6 +71,20 @@
         "username": "stratospher",
         "name": "stratospher",
         "avatar_template": "/user_avatar/bnoc.xyz/stratospher/{size}/134_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 7,
+        "username": "deadmanoz",
+        "name": "Deadmanoz",
+        "avatar_template": "/user_avatar/bnoc.xyz/deadmanoz/{size}/20_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 12,
+        "username": "matthias",
+        "name": "Matthias Grundmann",
+        "avatar_template": "/user_avatar/bnoc.xyz/matthias/{size}/39_2.png",
         "post_count": 1
       }
     ]

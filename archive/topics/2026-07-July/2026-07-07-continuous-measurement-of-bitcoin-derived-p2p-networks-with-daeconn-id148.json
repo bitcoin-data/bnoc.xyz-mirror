@@ -11,7 +11,7 @@
   "posts_count": 5,
   "reply_count": 1,
   "like_count": 8,
-  "views": 86,
+  "views": 90,
   "participant_count": 4,
   "word_count": 349,
   "archetype": "regular",
@@ -47,13 +47,6 @@
         "post_count": 2
       },
       {
-        "id": 2,
-        "username": "b10c",
-        "name": "b10c",
-        "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png",
-        "post_count": 1
-      },
-      {
         "id": 7,
         "username": "deadmanoz",
         "name": "Deadmanoz",
@@ -65,6 +58,13 @@
         "username": "stratospher",
         "name": "stratospher",
         "avatar_template": "/user_avatar/bnoc.xyz/stratospher/{size}/134_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 2,
+        "username": "b10c",
+        "name": "b10c",
+        "avatar_template": "/user_avatar/bnoc.xyz/b10c/{size}/4_2.png",
         "post_count": 1
       }
     ]

@@ -12,10 +12,10 @@
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 6,
+  "incoming_link_count": 10,
   "reads": 8,
   "readers_count": 7,
-  "score": 31.6,
+  "score": 51.6,
   "yours": false,
   "topic_id": 22,
   "topic_slug": "no-email-notifications-enabled",
@@ -61,6 +61,5 @@
   "can_accept_answer": false,
   "can_unaccept_answer": false,
   "accepted_answer": false,
-  "topic_accepted_answer": null,
-  "can_vote": false
+  "topic_accepted_answer": null
 }

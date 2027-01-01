@@ -12,10 +12,10 @@
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 7,
+  "incoming_link_count": 10,
   "reads": 23,
   "readers_count": 22,
-  "score": 39.6,
+  "score": 54.6,
   "yours": false,
   "topic_id": 114,
   "topic_slug": "a-bnoc-data-share",
@@ -61,6 +61,5 @@
   "can_accept_answer": false,
   "can_unaccept_answer": false,
   "accepted_answer": false,
-  "topic_accepted_answer": null,
-  "can_vote": false
+  "topic_accepted_answer": null
 }

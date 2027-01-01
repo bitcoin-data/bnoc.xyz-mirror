@@ -12,10 +12,10 @@
   "reply_count": 1,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 200,
+  "incoming_link_count": 215,
   "reads": 20,
   "readers_count": 19,
-  "score": 1009.0,
+  "score": 1084.0,
   "yours": false,
   "topic_id": 60,
   "topic_slug": "antpool-mines-two-blocks-at-height-925051",
@@ -61,6 +61,5 @@
   "can_accept_answer": false,
   "can_unaccept_answer": false,
   "accepted_answer": false,
-  "topic_accepted_answer": null,
-  "can_vote": false
+  "topic_accepted_answer": null
 }

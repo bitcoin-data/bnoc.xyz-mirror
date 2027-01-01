@@ -61,6 +61,5 @@
   "can_accept_answer": false,
   "can_unaccept_answer": false,
   "accepted_answer": false,
-  "topic_accepted_answer": true,
-  "can_vote": false
+  "topic_accepted_answer": true
 }

@@ -12,10 +12,10 @@
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 119,
+  "incoming_link_count": 121,
   "reads": 37,
   "readers_count": 36,
-  "score": 662.4,
+  "score": 672.4,
   "yours": false,
   "topic_id": 40,
   "topic_slug": "many-connections-to-bitproject-io-nodes",
@@ -72,6 +72,5 @@
   "can_accept_answer": false,
   "can_unaccept_answer": false,
   "accepted_answer": false,
-  "topic_accepted_answer": true,
-  "can_vote": false
+  "topic_accepted_answer": true
 }

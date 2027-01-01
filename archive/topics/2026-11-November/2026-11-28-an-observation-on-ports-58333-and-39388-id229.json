@@ -22,7 +22,7 @@
   "posts_count": 8,
   "reply_count": 3,
   "like_count": 23,
-  "views": 152,
+  "views": 160,
   "participant_count": 4,
   "word_count": 1132,
   "archetype": "regular",
@@ -65,17 +65,17 @@
         "post_count": 1
       },
       {
-        "id": 43,
-        "username": "stratospher",
-        "name": "stratospher",
-        "avatar_template": "/user_avatar/bnoc.xyz/stratospher/{size}/134_2.png",
-        "post_count": 1
-      },
-      {
         "id": 75,
         "username": "naiyoma",
         "name": "Naiyoma ",
         "avatar_template": "/user_avatar/bnoc.xyz/naiyoma/{size}/225_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 43,
+        "username": "stratospher",
+        "name": "stratospher",
+        "avatar_template": "/user_avatar/bnoc.xyz/stratospher/{size}/134_2.png",
         "post_count": 1
       }
     ]

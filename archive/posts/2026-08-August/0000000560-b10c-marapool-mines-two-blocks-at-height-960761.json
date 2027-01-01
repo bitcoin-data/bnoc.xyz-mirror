@@ -12,10 +12,10 @@
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 21,
+  "incoming_link_count": 22,
   "reads": 16,
   "readers_count": 15,
-  "score": 108.2,
+  "score": 113.2,
   "yours": false,
   "topic_id": 157,
   "topic_slug": "marapool-mines-two-blocks-at-height-960761",
@@ -61,6 +61,5 @@
   "can_accept_answer": false,
   "can_unaccept_answer": false,
   "accepted_answer": false,
-  "topic_accepted_answer": null,
-  "can_vote": false
+  "topic_accepted_answer": null
 }

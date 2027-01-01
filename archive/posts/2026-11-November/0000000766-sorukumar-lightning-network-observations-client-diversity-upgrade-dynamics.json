@@ -12,10 +12,10 @@
   "reply_count": 1,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 10,
+  "incoming_link_count": 13,
   "reads": 14,
   "readers_count": 13,
-  "score": 147.8,
+  "score": 162.8,
   "yours": false,
   "topic_id": 208,
   "topic_slug": "lightning-network-observations-client-diversity-upgrade-dynamics",
@@ -50,7 +50,7 @@
   "staff": false,
   "user_id": 62,
   "hidden": false,
-  "trust_level": 1,
+  "trust_level": 2,
   "deleted_at": null,
   "user_deleted": false,
   "edit_reason": null,
@@ -72,6 +72,5 @@
   "can_accept_answer": false,
   "can_unaccept_answer": false,
   "accepted_answer": false,
-  "topic_accepted_answer": null,
-  "can_vote": false
+  "topic_accepted_answer": null
 }

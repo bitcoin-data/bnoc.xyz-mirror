@@ -11,7 +11,7 @@
   "posts_count": 14,
   "reply_count": 4,
   "like_count": 22,
-  "views": 203,
+  "views": 211,
   "participant_count": 6,
   "word_count": 2460,
   "archetype": "regular",
@@ -68,17 +68,17 @@
         "post_count": 1
       },
       {
-        "id": 12,
-        "username": "matthias",
-        "name": "Matthias Grundmann",
-        "avatar_template": "/user_avatar/bnoc.xyz/matthias/{size}/39_2.png",
-        "post_count": 1
-      },
-      {
         "id": 16,
         "username": "ajtowns",
         "name": "Anthony Towns",
         "avatar_template": "/user_avatar/bnoc.xyz/ajtowns/{size}/64_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 12,
+        "username": "matthias",
+        "name": "Matthias Grundmann",
+        "avatar_template": "/user_avatar/bnoc.xyz/matthias/{size}/39_2.png",
         "post_count": 1
       }
     ]

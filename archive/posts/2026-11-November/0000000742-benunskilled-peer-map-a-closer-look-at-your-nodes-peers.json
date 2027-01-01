@@ -12,10 +12,10 @@
   "reply_count": 1,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 11,
+  "incoming_link_count": 12,
   "reads": 22,
   "readers_count": 21,
-  "score": 229.4,
+  "score": 234.4,
   "yours": false,
   "topic_id": 204,
   "topic_slug": "peer-map-a-closer-look-at-your-nodes-peers",
@@ -82,6 +82,5 @@
   "can_accept_answer": false,
   "can_unaccept_answer": false,
   "accepted_answer": false,
-  "topic_accepted_answer": null,
-  "can_vote": false
+  "topic_accepted_answer": null
 }

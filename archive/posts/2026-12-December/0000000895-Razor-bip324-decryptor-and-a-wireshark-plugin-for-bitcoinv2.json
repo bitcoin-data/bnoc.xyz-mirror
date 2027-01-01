@@ -12,10 +12,10 @@
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 2,
+  "incoming_link_count": 3,
   "reads": 11,
   "readers_count": 10,
-  "score": 87.2,
+  "score": 92.2,
   "yours": false,
   "topic_id": 234,
   "topic_slug": "bip324-decryptor-and-a-wireshark-plugin-for-bitcoinv2",
@@ -82,6 +82,5 @@
   "can_accept_answer": false,
   "can_unaccept_answer": false,
   "accepted_answer": false,
-  "topic_accepted_answer": null,
-  "can_vote": false
+  "topic_accepted_answer": null
 }

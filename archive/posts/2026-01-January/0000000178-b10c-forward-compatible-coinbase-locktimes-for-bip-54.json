@@ -12,10 +12,10 @@
   "reply_count": 1,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 196,
+  "incoming_link_count": 197,
   "reads": 27,
   "readers_count": 26,
-  "score": 1065.4,
+  "score": 1070.4,
   "yours": false,
   "topic_id": 75,
   "topic_slug": "forward-compatible-coinbase-locktimes-for-bip-54",
@@ -72,6 +72,5 @@
   "can_accept_answer": false,
   "can_unaccept_answer": false,
   "accepted_answer": false,
-  "topic_accepted_answer": null,
-  "can_vote": false
+  "topic_accepted_answer": null
 }

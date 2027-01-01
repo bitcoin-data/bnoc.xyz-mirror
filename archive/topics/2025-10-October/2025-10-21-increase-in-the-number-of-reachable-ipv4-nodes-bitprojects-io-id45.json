@@ -11,7 +11,7 @@
   "posts_count": 12,
   "reply_count": 3,
   "like_count": 9,
-  "views": 420,
+  "views": 424,
   "participant_count": 4,
   "word_count": 897,
   "archetype": "regular",
@@ -54,17 +54,17 @@
         "post_count": 3
       },
       {
-        "id": 8,
-        "username": "instagibbs",
-        "name": "Gregory Sanders",
-        "avatar_template": "/user_avatar/bnoc.xyz/instagibbs/{size}/34_2.png",
-        "post_count": 1
-      },
-      {
         "id": 43,
         "username": "stratospher",
         "name": "stratospher",
         "avatar_template": "/user_avatar/bnoc.xyz/stratospher/{size}/134_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 8,
+        "username": "instagibbs",
+        "name": "Gregory Sanders",
+        "avatar_template": "/user_avatar/bnoc.xyz/instagibbs/{size}/34_2.png",
         "post_count": 1
       }
     ]

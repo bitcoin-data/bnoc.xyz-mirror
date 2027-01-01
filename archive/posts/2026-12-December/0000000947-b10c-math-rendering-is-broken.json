@@ -7,15 +7,15 @@
   "cooked": "<p>It seems like Math rendering broke at some point. I\u2019ll look into a way to fix that.</p>\n<div class=\"math\">\nx = \\frac{t}{a} = \\frac{30\\ \\text{min}}{10\\ \\text{min}} = 3\n</div>",
   "post_number": 1,
   "post_type": 1,
-  "posts_count": 1,
+  "posts_count": 2,
   "updated_at": "2026-12-17T23:39:23.026Z",
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 0,
-  "reads": 7,
-  "readers_count": 6,
-  "score": 1.2,
+  "incoming_link_count": 4,
+  "reads": 10,
+  "readers_count": 9,
+  "score": 22.0,
   "yours": false,
   "topic_id": 247,
   "topic_slug": "math-rendering-is-broken",
@@ -61,6 +61,5 @@
   "can_accept_answer": false,
   "can_unaccept_answer": false,
   "accepted_answer": false,
-  "topic_accepted_answer": null,
-  "can_vote": false
+  "topic_accepted_answer": true
 }

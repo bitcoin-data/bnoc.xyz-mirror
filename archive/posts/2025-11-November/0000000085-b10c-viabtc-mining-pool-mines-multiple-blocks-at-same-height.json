@@ -12,10 +12,10 @@
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 205,
+  "incoming_link_count": 221,
   "reads": 15,
   "readers_count": 14,
-  "score": 1043.0,
+  "score": 1123.0,
   "yours": false,
   "topic_id": 48,
   "topic_slug": "viabtc-mining-pool-mines-multiple-blocks-at-same-height",
@@ -72,6 +72,5 @@
   "can_accept_answer": false,
   "can_unaccept_answer": false,
   "accepted_answer": false,
-  "topic_accepted_answer": null,
-  "can_vote": false
+  "topic_accepted_answer": null
 }

@@ -11,7 +11,7 @@
   "posts_count": 27,
   "reply_count": 7,
   "like_count": 27,
-  "views": 497,
+  "views": 559,
   "participant_count": 6,
   "word_count": 2319,
   "archetype": "regular",
@@ -68,17 +68,17 @@
         "post_count": 2
       },
       {
-        "id": 46,
-        "username": "murchandamus",
-        "name": "Mark \"Murch\" Erhardt",
-        "avatar_template": "/user_avatar/bnoc.xyz/murchandamus/{size}/142_2.png",
-        "post_count": 1
-      },
-      {
         "id": 93,
         "username": "polespinasa",
         "name": "Pol Espinasa",
         "avatar_template": "/user_avatar/bnoc.xyz/polespinasa/{size}/356_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 46,
+        "username": "murchandamus",
+        "name": "Mark \"Murch\" Erhardt",
+        "avatar_template": "/user_avatar/bnoc.xyz/murchandamus/{size}/142_2.png",
         "post_count": 1
       }
     ]

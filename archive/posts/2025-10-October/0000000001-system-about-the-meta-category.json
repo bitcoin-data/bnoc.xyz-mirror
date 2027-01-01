@@ -12,10 +12,10 @@
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 7,
+  "incoming_link_count": 10,
   "reads": 5,
   "readers_count": 4,
-  "score": 36.0,
+  "score": 51.0,
   "yours": false,
   "topic_id": 1,
   "topic_slug": "about-the-meta-category",
@@ -61,6 +61,5 @@
   "can_accept_answer": false,
   "can_unaccept_answer": false,
   "accepted_answer": false,
-  "topic_accepted_answer": null,
-  "can_vote": false
+  "topic_accepted_answer": null
 }

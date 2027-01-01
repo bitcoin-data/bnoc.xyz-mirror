@@ -11,7 +11,7 @@
   "posts_count": 8,
   "reply_count": 2,
   "like_count": 5,
-  "views": 267,
+  "views": 268,
   "participant_count": 5,
   "word_count": 1773,
   "archetype": "regular",
@@ -54,17 +54,17 @@
         "post_count": 2
       },
       {
-        "id": 3,
-        "username": "mzumsande",
-        "name": "Martin Zumsande",
-        "avatar_template": "/user_avatar/bnoc.xyz/mzumsande/{size}/11_2.png",
-        "post_count": 1
-      },
-      {
         "id": 21,
         "username": "Crypt-iQ",
         "name": "Eugene",
         "avatar_template": "/user_avatar/bnoc.xyz/crypt-iq/{size}/177_2.png",
+        "post_count": 1
+      },
+      {
+        "id": 3,
+        "username": "mzumsande",
+        "name": "Martin Zumsande",
+        "avatar_template": "/user_avatar/bnoc.xyz/mzumsande/{size}/11_2.png",
         "post_count": 1
       },
       {

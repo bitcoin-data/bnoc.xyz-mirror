@@ -12,10 +12,10 @@
   "reply_count": 0,
   "reply_to_post_number": null,
   "quote_count": 0,
-  "incoming_link_count": 43,
+  "incoming_link_count": 44,
   "reads": 26,
   "readers_count": 25,
-  "score": 310.2,
+  "score": 315.2,
   "yours": false,
   "topic_id": 152,
   "topic_slug": "os-fingerprints-of-16-6k-bitcoin-nodes",
@@ -72,6 +72,5 @@
   "can_accept_answer": false,
   "can_unaccept_answer": false,
   "accepted_answer": false,
-  "topic_accepted_answer": null,
-  "can_vote": false
+  "topic_accepted_answer": null
 }
