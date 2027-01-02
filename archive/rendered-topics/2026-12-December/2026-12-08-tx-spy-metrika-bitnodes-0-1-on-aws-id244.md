@@ -114,3 +114,9 @@ Tracked as https://bitcoin-noc.github.io/network-entities/metrika-bitnodes/
 
 -------------------------
 
+turtus | 2027-01-02 00:23:08 UTC | #4
+
+I noticed a new IPv4 address for the entity: 3.90.230.55
+
+-------------------------
+
